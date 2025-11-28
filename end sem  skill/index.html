@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Student Search Filter</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Student List Filter</h1>
+        
+        <input 
+            type="text" 
+            id="searchInput" 
+            placeholder="Search by name or roll number..."
+            onkeyup="filterStudents()" 
+        >
+        
+        <ul id="studentList">
+            <li data-roll="101"><span>Yasasri</span> (Roll: 101)</li>
+            <li data-roll="102"><span>Pallavi</span> (Roll: 102)</li>
+            <li data-roll="103"><span>Nohitha</span> (Roll: 103)</li>
+            <li data-roll="104"><span>Haneef</span> (Roll: 104)</li>
+            <li data-roll="105"><span>Sunny</span> (Roll: 105)</li>
+            </ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
